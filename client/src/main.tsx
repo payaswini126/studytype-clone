@@ -66,7 +66,7 @@ function App() {
     return () => { cancelAnimationFrame(raf); lenis?.destroy(); lenis = null; };
   }, []);
   useEffect(() => {
-    document.title = path === '/practice' ? 'Practice · StudyKite' : path === '/plan' ? 'Study plan · StudyKite' : 'StudyKite · Adaptive SAT practice (educational clone)';
+    document.title = path === '/practice' ? 'Practice · StudyKite' : path === '/plan' ? 'Study plan · StudyKite' : 'StudyKite: Adaptive SAT Practice & Score Projection';
   }, [path]);
   const skill = new URLSearchParams(search).get('skill') || undefined;
   let page;

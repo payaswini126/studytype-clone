@@ -52,7 +52,7 @@ vercel.json      static output = client/dist, /api/* rewritten to the function, 
 ```
 
 ## Live demo
-https://studytype-clone.vercel.app (to be imported on Vercel: Framework Preset "Other", Root Directory `./`, no overrides, no env vars).
+**https://studytype-clone.vercel.app** (Vercel: Framework Preset "Other", Root Directory `./`, no overrides, no env vars)
 
 Note: on Vercel the SQLite file lives in `/tmp`, so demo progress is per serverless instance and can reset at any time. That is fine for a demo.
 
